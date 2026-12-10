@@ -1,0 +1,326 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ARCANE ATLAS | Folklore Atlas</title>
+
+    <!-- css file -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- js files -->
+    <script src="data.js" defer></script>
+    <script src="app.js" defer></script>
+</head>
+
+<body data-page="atlas">
+
+    <!-- header -->
+    <header class="site-header">
+        <div class="container header-inner">
+
+            <!-- logo -->
+            <a href="index.html" class="logo">
+                <span class="logo-symbol">✦</span>ARCANE ATLAS
+            </a>
+
+            <!-- desktop menu -->
+            <nav class="desktop-nav" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="explore.html">Explore Creatures</a>
+                <a href="atlas.html" class="active" aria-current="page">
+                    Folklore Atlas
+                </a>
+                <a href="quiz.html">Mythology Quiz</a>
+            </nav>
+
+            <!-- mobile menu button -->
+            <button id="menuToggle"
+                    class="menu-toggle"
+                    type="button"
+                    aria-label="Open menu"
+                    aria-controls="mobileNav"
+                    aria-expanded="false">
+                ☰
+            </button>
+
+        </div>
+
+        <!-- mobile menu -->
+        <nav id="mobileNav" class="mobile-nav" aria-label="Mobile navigation">
+            <a href="index.html">Home</a>
+            <a href="explore.html">Explore Creatures</a>
+            <a href="atlas.html" class="active" aria-current="page">
+                Folklore Atlas
+            </a>
+            <a href="quiz.html">Mythology Quiz</a>
+        </nav>
+    </header>
+
+
+    <!-- main content -->
+    <main>
+
+        <!-- page heading -->
+        <section class="page-heading">
+            <div class="container">
+
+                <h1>FOLKLORE ATLAS</h1>
+
+                <div class="section-rule"></div>
+
+                <p>
+                    Discover legendary creatures from different
+                    regions of the world.
+                </p>
+
+            </div>
+        </section>
+
+
+        <!-- atlas section -->
+        <section class="container atlas-section">
+
+            <h2>SELECT A REGION</h2>
+
+            <!-- region buttons -->
+            <div class="region-buttons">
+
+                <button type="button"
+                        class="region-button active"
+                        data-region="Europe"
+                        aria-pressed="true">
+                    EUROPE
+                </button>
+
+                <button type="button"
+                        class="region-button"
+                        data-region="Asia"
+                        aria-pressed="false">
+                    ASIA
+                </button>
+
+                <button type="button"
+                        class="region-button"
+                        data-region="Africa"
+                        aria-pressed="false">
+                    AFRICA
+                </button>
+
+                <button type="button"
+                        class="region-button"
+                        data-region="Oceans"
+                        aria-pressed="false">
+                    OCEANS
+                </button>
+
+            </div>
+
+
+            <!-- selected region -->
+            <div class="atlas-panel">
+
+                <h2 id="selectedRegion">
+                    SELECTED REGION: EUROPE
+                </h2>
+
+                <p id="regionDescription">
+                    Explore legendary creatures associated
+                    with European folklore.
+                </p>
+
+
+                <!-- creature cards -->
+                <div id="atlasCards" class="atlas-cards">
+
+                    <!-- dragon -->
+                    <article class="creature-card"
+                             data-region="Europe">
+
+                        <div class="card-image">
+                            <picture>
+                                <source media="(max-width: 600px)"
+                                        srcset="images/Mobile/Image%20placeholderDRAGON.png">
+
+                                <img src="images/Desktop/HomepageDRAGON.png"
+                                     alt="Dragon folklore illustration"
+                                     loading="lazy">
+                            </picture>
+                        </div>
+
+                        <h3>Dragon</h3>
+
+                        <a href="creature.html?id=dragon"
+                           class="btn btn-outline">
+                            VIEW MORE →
+                        </a>
+
+                    </article>
+
+
+                    <!-- phoenix -->
+                    <article class="creature-card"
+                             data-region="Europe">
+
+                        <div class="card-image">
+                            <picture>
+                                <source media="(max-width: 600px)"
+                                        srcset="images/Mobile/Image%20placeholderPHOENIX.png">
+
+                                <img src="images/Desktop/HomepagePHOENIX.png"
+                                     alt="Phoenix folklore illustration"
+                                     loading="lazy">
+                            </picture>
+                        </div>
+
+                        <h3>Phoenix</h3>
+
+                        <a href="creature.html?id=phoenix"
+                           class="btn btn-outline">
+                            VIEW MORE →
+                        </a>
+
+                    </article>
+
+
+                    <!-- banshee -->
+                    <article class="creature-card"
+                             data-region="Europe">
+
+                        <div class="card-image">
+                            <picture>
+                                <source media="(max-width: 600px)"
+                                        srcset="images/Mobile/Image%20areaBANSHEE.png">
+
+                                <img src="images/Desktop/ExploreCBANSHEE.png"
+                                     alt="Banshee folklore illustration"
+                                     loading="lazy">
+                            </picture>
+                        </div>
+
+                        <h3>Banshee</h3>
+
+                        <a href="creature.html?id=banshee"
+                           class="btn btn-outline">
+                            VIEW MORE →
+                        </a>
+
+                    </article>
+
+
+                    <!-- kitsune -->
+                    <article class="creature-card"
+                             data-region="Asia"
+                             hidden>
+
+                        <div class="card-image">
+                            <picture>
+                                <source media="(max-width: 600px)"
+                                        srcset="images/Mobile/Image%20placeholderKITSUNE.png">
+
+                                <img src="images/Desktop/HomepageKITSUNE.png"
+                                     alt="Kitsune folklore illustration"
+                                     loading="lazy">
+                            </picture>
+                        </div>
+
+                        <h3>Kitsune</h3>
+
+                        <a href="creature.html?id=kitsune"
+                           class="btn btn-outline">
+                            VIEW MORE →
+                        </a>
+
+                    </article>
+
+
+                    <!-- anansi -->
+                    <article class="creature-card"
+                             data-region="Africa"
+                             hidden>
+
+                        <div class="card-image">
+                            <picture>
+                                <source media="(max-width: 600px)"
+                                        srcset="images/Mobile/Image%20areaANANSI.png">
+
+                                <img src="images/Desktop/ExploreCANANSI.png"
+                                     alt="Anansi folklore illustration"
+                                     loading="lazy">
+                            </picture>
+                        </div>
+
+                        <h3>Anansi</h3>
+
+                        <a href="creature.html?id=anansi"
+                           class="btn btn-outline">
+                            VIEW MORE →
+                        </a>
+
+                    </article>
+
+
+                    <!-- kraken -->
+                    <article class="creature-card"
+                             data-region="Oceans"
+                             hidden>
+
+                        <div class="card-image">
+                            <picture>
+                                <source media="(max-width: 600px)"
+                                        srcset="images/Mobile/Image%20areaKRAKEN.png">
+
+                                <img src="images/Desktop/ExploreCKRAKEN.png"
+                                     alt="Kraken folklore illustration"
+                                     loading="lazy">
+                            </picture>
+                        </div>
+
+                        <h3>Kraken</h3>
+
+                        <a href="creature.html?id=kraken"
+                           class="btn btn-outline">
+                            VIEW MORE →
+                        </a>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- footer -->
+    <footer class="site-footer">
+
+        <h2>ARCANE ATLAS</h2>
+
+        <p>Explore the Legends. Uncover the Unknown.</p>
+
+        <!-- footer links -->
+        <nav class="footer-links" aria-label="Footer navigation">
+            <a href="index.html">Home</a>
+            <span>•</span>
+            <a href="explore.html">Explore</a>
+            <span>•</span>
+            <a href="atlas.html">Atlas</a>
+            <span>•</span>
+            <a href="quiz.html">Quiz</a>
+        </nav>
+
+        <!-- copyright -->
+        <div class="copyright">
+            © 2026 ARCANE ATLAS
+        </div>
+
+    </footer>
+
+</body>
+</html>

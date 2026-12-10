@@ -1,0 +1,199 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ARCANE ATLAS | Creature Profile</title>
+
+    <!-- css file -->
+    <link rel="stylesheet" href="assets/style.css">
+
+    <!-- js files -->
+    <script src="assets/data.js" defer></script>
+    <script src="assets/app.js" defer></script>
+</head>
+
+<body data-page="creature">
+
+    <!-- header -->
+    <header class="site-header">
+        <div class="container header-inner">
+
+            <!-- logo -->
+            <a href="index.html" class="logo">
+                <span class="logo-symbol">✦</span>ARCANE ATLAS
+            </a>
+
+            <!-- desktop menu -->
+            <nav class="desktop-nav" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="explore.html" class="active" aria-current="page">
+                    Explore Creatures
+                </a>
+                <a href="atlas.html">Folklore Atlas</a>
+                <a href="quiz.html">Mythology Quiz</a>
+            </nav>
+
+            <!-- mobile menu button -->
+            <button id="menuToggle"
+                    class="menu-toggle"
+                    type="button"
+                    aria-label="Open menu"
+                    aria-controls="mobileNav"
+                    aria-expanded="false">
+                ☰
+            </button>
+
+        </div>
+
+        <!-- mobile menu -->
+        <nav id="mobileNav" class="mobile-nav" aria-label="Mobile navigation">
+            <a href="index.html">Home</a>
+            <a href="explore.html" class="active" aria-current="page">
+                Explore Creatures
+            </a>
+            <a href="atlas.html">Folklore Atlas</a>
+            <a href="quiz.html">Mythology Quiz</a>
+        </nav>
+    </header>
+
+
+    <!-- main content -->
+    <main>
+
+        <!-- back button -->
+        <div class="container">
+
+            <a href="explore.html" class="profile-back">
+                ← Back to Explore
+            </a>
+
+            <!-- mobile creature image -->
+            <div class="profile-mobile-image">
+
+                <picture>
+                    <source id="creatureMobileSource"
+                            media="(max-width: 600px)"
+                            srcset="images/Mobile/CreatureDRAGON.png">
+
+                    <img id="creatureMobileImage"
+                         src="images/Desktop/CreatureP%20Dragon.png"
+                         alt="Dragon folklore illustration">
+                </picture>
+
+            </div>
+
+        </div>
+
+
+        <!-- creature banner -->
+        <section id="profileHero"
+                 class="profile-hero"
+                 style="background-image: url('images/Desktop/CreatureP%20Dragon.png');">
+
+            <div class="container profile-hero-content">
+
+                <!-- creature name -->
+                <h1 id="creatureName">DRAGON</h1>
+
+                <!-- creature details -->
+                <div class="profile-details">
+
+                    <p>
+                        Region:
+                        <span id="creatureRegion">Europe</span>
+                    </p>
+
+                    <p>
+                        Origin:
+                        <span id="creatureOrigin">European Folklore</span>
+                    </p>
+
+                    <p>
+                        Category:
+                        <span id="creatureCategory">Beast</span>
+                    </p>
+
+                </div>
+
+                <!-- favorites button -->
+                <button id="favoriteButton"
+                        class="btn btn-outline favorite-button"
+                        type="button">
+                    SAVE TO FAVORITES
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- creature information -->
+        <div class="container">
+
+            <!-- about section -->
+            <section class="profile-section">
+
+                <h2>ABOUT THE CREATURE</h2>
+
+                <p id="creatureDescription">
+                    Dragons are legendary creatures found in European folklore.
+                    They are often depicted as powerful, winged beings associated
+                    with fire, treasure and ancient myths.
+                </p>
+
+            </section>
+
+            <div class="section-rule"></div>
+
+
+            <!-- abilities section -->
+            <section class="profile-section">
+
+                <h2>ABILITIES &amp; CHARACTERISTICS</h2>
+
+                <ul id="creatureAbilities" class="abilities-list">
+                    <li>Fire Breathing</li>
+                    <li>Flight</li>
+                    <li>Immense Strength</li>
+                </ul>
+
+            </section>
+
+            <div class="section-rule"></div>
+
+        </div>
+
+    </main>
+
+
+    <!-- footer -->
+    <footer class="site-footer">
+
+        <h2>ARCANE ATLAS</h2>
+
+        <p>Explore the Legends. Uncover the Unknown.</p>
+
+        <!-- footer links -->
+        <nav class="footer-links" aria-label="Footer navigation">
+            <a href="index.html">Home</a>
+            <span>•</span>
+            <a href="explore.html">Explore</a>
+            <span>•</span>
+            <a href="atlas.html">Atlas</a>
+            <span>•</span>
+            <a href="quiz.html">Quiz</a>
+        </nav>
+
+        <!-- copyright -->
+        <div class="copyright">
+            © 2026 ARCANE ATLAS
+        </div>
+
+    </footer>
+
+</body>
+</html>

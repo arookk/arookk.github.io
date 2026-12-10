@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>ARCANE ATLAS | Mythology Quiz</title>
+
+    <!-- css file -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- js files -->
+    <script src="data.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+
+  <body data-page="quiz">
+    <!-- header -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <!-- logo -->
+        <a href="index.html" class="logo">
+          <span class="logo-symbol">✦</span>ARCANE ATLAS
+        </a>
+
+        <!-- desktop menu -->
+        <nav class="desktop-nav" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="explore.html">Explore Creatures</a>
+          <a href="atlas.html">Folklore Atlas</a>
+          <a href="quiz.html" class="active" aria-current="page">
+            Mythology Quiz
+          </a>
+        </nav>
+
+        <!-- mobile menu button -->
+        <button
+          id="menuToggle"
+          class="menu-toggle"
+          type="button"
+          aria-label="Open menu"
+          aria-controls="mobileNav"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+      </div>
+
+      <!-- mobile menu -->
+      <nav id="mobileNav" class="mobile-nav" aria-label="Mobile navigation">
+        <a href="index.html">Home</a>
+        <a href="explore.html">Explore Creatures</a>
+        <a href="atlas.html">Folklore Atlas</a>
+        <a href="quiz.html" class="active" aria-current="page">
+          Mythology Quiz
+        </a>
+      </nav>
+    </header>
+
+    <!-- main content -->
+    <main>
+      <!-- page heading -->
+      <section class="page-heading">
+        <div class="container">
+          <h1>MYTHOLOGY QUIZ</h1>
+
+          <div class="section-rule"></div>
+
+          <p>Test your knowledge of legendary creatures and folklore!</p>
+        </div>
+      </section>
+
+      <!-- quiz section -->
+      <section class="container quiz-section">
+        <div id="quizContent">
+          <!-- question progress -->
+          <div id="quizQuestionArea">
+            <div class="quiz-status">
+              <h2 id="questionNumber">QUESTION 1 OF 5</h2>
+
+              <!-- progress bar -->
+              <div
+                class="quiz-progress"
+                id="quizProgress"
+                role="progressbar"
+                aria-label="Quiz progress"
+                aria-valuemin="0"
+                aria-valuemax="5"
+                aria-valuenow="1"
+              >
+                <div
+                  id="progressFill"
+                  class="quiz-progress-fill"
+                  style="width: 20%"
+                ></div>
+              </div>
+            </div>
+
+            <!-- parchment scroll -->
+            <div
+              class="scroll-panel"
+              id="scrollPanel"
+              style="
+                background-image: url(&quot;images/Desktop/Quiz%20question%20card.png&quot;);
+              "
+            >
+              <!-- question -->
+              <h3 id="quizQuestion">
+                Which mythical creature is a fox spirit from Japanese folklore?
+              </h3>
+
+              <!-- answer buttons -->
+              <div class="quiz-answers">
+                <button
+                  type="button"
+                  class="quiz-answer"
+                  data-answer="0"
+                  aria-pressed="false"
+                >
+                  ○ &nbsp; Dragon
+                </button>
+
+                <button
+                  type="button"
+                  class="quiz-answer"
+                  data-answer="1"
+                  aria-pressed="false"
+                >
+                  ○ &nbsp; Kitsune
+                </button>
+
+                <button
+                  type="button"
+                  class="quiz-answer"
+                  data-answer="2"
+                  aria-pressed="false"
+                >
+                  ○ &nbsp; Kraken
+                </button>
+
+                <button
+                  type="button"
+                  class="quiz-answer"
+                  data-answer="3"
+                  aria-pressed="false"
+                >
+                  ○ &nbsp; Phoenix
+                </button>
+              </div>
+
+              <!-- answer feedback -->
+              <div
+                id="quizFeedback"
+                class="quiz-feedback"
+                aria-live="polite"
+              ></div>
+
+              <!-- submit button -->
+              <button
+                id="submitAnswer"
+                class="btn quiz-action"
+                type="button"
+                disabled
+              >
+                SUBMIT ANSWER →
+              </button>
+
+              <!-- next button -->
+              <button
+                id="nextQuestion"
+                class="btn quiz-action"
+                type="button"
+                hidden
+                disabled
+              >
+                NEXT QUESTION →
+              </button>
+            </div>
+          </div>
+
+          <!-- quiz results -->
+          <div id="quizResult" class="quiz-result" hidden>
+            <h2>QUIZ COMPLETE!</h2>
+
+            <div id="finalScore" class="quiz-score">0/5</div>
+
+            <p id="resultMessage">You got 0 out of 5 questions correct.</p>
+
+            <!-- restart button -->
+            <button id="restartQuiz" class="btn" type="button">
+              TRY AGAIN
+            </button>
+
+            <a href="explore.html" class="btn btn-outline">
+              EXPLORE CREATURES
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- footer -->
+    <footer class="site-footer">
+      <h2>ARCANE ATLAS</h2>
+
+      <p>Explore the Legends. Uncover the Unknown.</p>
+
+      <!-- footer links -->
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="index.html">Home</a>
+        <span>•</span>
+        <a href="explore.html">Explore</a>
+        <span>•</span>
+        <a href="atlas.html">Atlas</a>
+        <span>•</span>
+        <a href="quiz.html">Quiz</a>
+      </nav>
+
+      <!-- copyright -->
+      <div class="copyright">© 2026 ARCANE ATLAS</div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,1056 @@
+/* FONTS */
+
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=DM+Sans:wght@400;500;600;700&display=swap");
+
+/* BASIC WEBSITE STYLING */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #f3ebdd;
+  color: #30282c;
+  font-family: "DM Sans", Arial, sans-serif;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  line-height: 1;
+  margin-top: 0;
+}
+
+h1,
+h2 {
+  color: #793d50;
+}
+
+h1 {
+  font-size: clamp(2.8rem, 5vw, 4.5rem);
+}
+
+h2 {
+  font-size: clamp(2rem, 3.5vw, 3rem);
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* HEADER AND NAVIGATION */
+
+.site-header {
+  background: #fff9f0;
+  border-bottom: 2px solid #b58b60;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 80px;
+  gap: 24px;
+}
+
+.logo {
+  color: #793d50;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 2rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.logo-symbol {
+  margin-right: 12px;
+  font-family: Georgia, serif;
+}
+
+.desktop-nav {
+  display: flex;
+  gap: 25px;
+  align-items: center;
+}
+
+.desktop-nav a {
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.desktop-nav a.active,
+.desktop-nav a:hover {
+  text-decoration: underline;
+  text-decoration-color: #793d50;
+  text-decoration-thickness: 3px;
+  text-underline-offset: 7px;
+}
+
+.menu-toggle,
+.mobile-nav {
+  display: none;
+}
+
+/* BUTTONS */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 12px 28px;
+  background: #793d50;
+  border: 1px solid #b58b60;
+  border-radius: 5px;
+  color: white;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-align: center;
+  text-transform: uppercase;
+  transition:
+    background 0.2s,
+    transform 0.2s;
+}
+
+.btn:hover {
+  background: #622c3e;
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  background: #fff9f0;
+  color: #793d50;
+}
+
+.btn-outline:hover {
+  background: #f0dfcd;
+  color: #793d50;
+}
+
+.btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* DECORATIVE LINES */
+
+.section-rule {
+  position: relative;
+  height: 1px;
+  background: #b58b60;
+  margin: 30px 0;
+}
+
+.section-rule::after {
+  content: "◆";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  padding: 0 12px;
+  background: #f3ebdd;
+  color: #b58b60;
+  font-size: 15px;
+}
+
+/* PAGE HEADINGS */
+
+.page-heading {
+  text-align: center;
+  padding: 58px 0 55px;
+}
+
+.page-heading h1 {
+  margin: 0 0 16px;
+}
+
+.page-heading p {
+  color: #756c68;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.page-heading .section-rule {
+  max-width: 420px;
+  margin: 0 auto 25px;
+}
+
+/* HOMEPAGE HERO */
+
+.hero {
+  min-height: 420px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #d9d0be;
+  background-position: center;
+  background-size: cover;
+  position: relative;
+  text-align: center;
+  background-blend-mode: luminosity;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(245, 237, 222, 0.2);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 800px;
+  padding: 40px 20px;
+}
+
+.hero-label {
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  margin: 25px 0;
+  font-size: clamp(3.2rem, 6vw, 5.3rem);
+}
+
+.hero p {
+  max-width: 470px;
+  margin: 0 auto 24px;
+  color: #000000;
+  font-size: 1.1rem;
+}
+
+/* FEATURED CREATURES */
+
+.home-section {
+  padding: 30px 0 70px;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.creature-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 35px;
+}
+
+.creature-card {
+  background: #fff9f0;
+  border: 1.5px solid #b88c60;
+  border-radius: 6px;
+  padding: 12px;
+  text-align: center;
+  min-width: 0;
+}
+
+.card-image {
+  width: 100%;
+  height: 300;
+  width: 268;
+  padding: 6px;
+  background: #dfd0b9;
+  overflow: hidden;
+}
+
+.card-image picture,
+.card-image img {
+  width: 100%;
+  height: 100%;
+}
+
+.card-image img {
+  object-fit: cover;
+  mix-blend-mode: luminosity;
+}
+
+.creature-card h3 {
+  color: #30282c;
+  font-size: 1.9rem;
+  margin: 14px 0 22px;
+  text-transform: uppercase;
+}
+
+.creature-card .btn {
+  min-width: 165px;
+  margin-bottom: 2px;
+}
+
+.view-all {
+  text-align: center;
+  margin-top: 32px;
+}
+
+/* HOMEPAGE QUIZ BANNER */
+
+.quiz-promo {
+  margin: 10px auto 55px;
+  max-width: 1100px;
+  min-height: 210px;
+  border: 1px solid #b58b60;
+  border-radius: 5px;
+  background-color: #e7ddcd;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background-blend-mode: luminosity;
+}
+
+.quiz-promo h2 {
+  margin: 0 0 10px;
+}
+
+.quiz-promo p {
+  color: #756c68;
+}
+
+.quiz-promo .btn {
+  min-width: 190px;
+}
+
+/* EXPLORE PAGE */
+
+.explore-controls {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 25px;
+  margin: 0 auto 20px;
+  max-width: 1080px;
+}
+
+.explore-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.explore-tab {
+  padding: 13px 30px;
+  background: #fff9f0;
+  color: #793d50;
+  border: 1px solid #b58b60;
+  border-radius: 5px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.explore-tab.active,
+.explore-tab:hover {
+  background: #793d50;
+  color: white;
+}
+
+.search-wrap {
+  position: relative;
+}
+
+.search-wrap::before {
+  content: "⌕";
+  position: absolute;
+  left: 16px;
+  top: 7px;
+  font-size: 26px;
+  color: #756c68;
+}
+
+.search-input,
+.region-select {
+  width: 100%;
+  min-height: 49px;
+  background: #fff9f0;
+  border: 1px solid #b58b60;
+  border-radius: 4px;
+  padding: 10px 18px;
+  color: #30282c;
+}
+
+.search-input {
+  padding-left: 42px;
+}
+
+.result-count {
+  max-width: 1080px;
+  margin: 0 auto 25px;
+  color: #756c68;
+  font-size: 0.85rem;
+}
+
+.explore-grid {
+  margin-bottom: 45px;
+}
+
+.empty-message {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+/* CREATURE PROFILE */
+
+.profile-back {
+  display: inline-block;
+  color: #793d50;
+  font-weight: 700;
+  margin: 35px 0 20px;
+}
+
+.profile-hero {
+  position: relative;
+  min-height: 520px;
+  background-color: #e6dccb;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+}
+
+.profile-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(245, 237, 222, 0.78),
+    rgba(245, 237, 222, 0.08)
+  );
+}
+
+.profile-hero-content {
+  position: relative;
+  z-index: 1;
+  padding: 50px 0;
+}
+
+.profile-hero h1 {
+  font-size: 5rem;
+  margin-bottom: 35px;
+}
+
+.profile-details p {
+  font-size: 1.05rem;
+  margin-bottom: 22px;
+}
+
+.profile-details strong {
+  font-weight: 500;
+}
+
+.favorite-button {
+  width: 260px;
+  margin-top: 25px;
+}
+
+.profile-mobile-image {
+  display: none;
+}
+
+.profile-section {
+  padding: 30px 0 50px;
+}
+
+.profile-section h2 {
+  margin-bottom: 25px;
+}
+
+.profile-section p {
+  max-width: 1000px;
+  font-size: 1.05rem;
+  line-height: 1.5;
+}
+
+.abilities-list {
+  display: flex;
+  gap: 45px;
+  flex-wrap: wrap;
+  padding-left: 16px;
+  font-size: 1.05rem;
+}
+
+/* FOLKLORE ATLAS */
+
+.atlas-section {
+  padding-bottom: 45px;
+}
+
+.atlas-section h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.region-buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+  margin-bottom: 45px;
+}
+
+.region-button {
+  min-height: 56px;
+  border: 1px solid #b58b60;
+  border-radius: 4px;
+  background: #fff9f0;
+  color: #793d50;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.region-button.active,
+.region-button:hover {
+  background: #793d50;
+  color: white;
+}
+
+.atlas-panel {
+  min-height: 500px;
+  padding: 35px 50px 55px;
+  border: 1px solid #b58b60;
+  border-radius: 5px;
+  background: #fff9f0;
+  text-align: center;
+}
+
+.atlas-panel h2 {
+  margin: 0 0 20px;
+}
+
+.atlas-panel > p {
+  color: #756c68;
+  margin: 0 auto 45px;
+  max-width: 340px;
+}
+
+.atlas-cards {
+  display: grid;
+  grid-template-columns: repeat(2, 300px);
+  justify-content: center;
+  gap: 75px;
+}
+
+.atlas-cards .card-image {
+  height: 215px;
+}
+
+/* MYTHOLOGY QUIZ */
+
+.quiz-section {
+  padding: 10px 0 65px;
+}
+
+.quiz-status {
+  max-width: 550px;
+  margin: 0 auto 18px;
+  text-align: center;
+}
+
+.quiz-status h2 {
+  font-size: 1.8rem;
+  margin-bottom: 18px;
+}
+
+.quiz-progress {
+  height: 15px;
+  border: 1px solid #b58b60;
+  border-radius: 4px;
+  overflow: hidden;
+  background: #fff9f0;
+}
+
+.quiz-progress-fill {
+  height: 100%;
+  background: #793d50;
+  transition: width 0.2s;
+}
+
+.scroll-panel {
+  max-width: 760px;
+  min-height: 610px;
+  margin: 0 auto;
+  padding: 100px 95px 95px;
+  background-color: #f3ebdd;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  background-position: center;
+  background-blend-mode: luminosity;
+}
+
+.scroll-panel h3 {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.5rem;
+  line-height: 1;
+  margin: 0 0 35px;
+  padding-left: 30px;
+}
+
+.quiz-answers {
+  display: grid;
+  gap: 15px;
+}
+
+.quiz-answer {
+  min-height: 55px;
+  padding: 12px 15px;
+  text-align: left;
+  border: 1px solid #b58b60;
+  border-radius: 4px;
+  background: #f3e9d8;
+  color: #30282c;
+}
+
+.quiz-answer.selected {
+  background: #ecd7bb;
+  color: #793d50;
+  font-weight: 700;
+}
+
+.quiz-answer.correct {
+  outline: 2px solid #52815d;
+  background: #e0e6d9;
+}
+
+.quiz-answer.incorrect {
+  outline: 2px solid #b95353;
+}
+
+.quiz-action {
+  display: block;
+  width: 70%;
+  margin: 35px auto 0;
+}
+
+.quiz-feedback {
+  margin: 20px 0;
+  padding: 12px;
+  border-radius: 5px;
+  text-align: center;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  font-weight: 500;
+}
+
+.feedback-correct {
+  background: #e1e9dc;
+  color: #35613d;
+  border: 1px solid #6b936e;
+}
+
+.feedback-wrong {
+  background: #f2dfdc;
+  color: #963f3f;
+  border: 1px solid #bc7777;
+}
+
+.quiz-result {
+  text-align: center;
+}
+
+.quiz-result h2 {
+  margin-bottom: 25px;
+}
+
+.quiz-score {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 5rem;
+  color: #793d50;
+  font-weight: 700;
+}
+
+.quiz-result .btn {
+  margin: 10px;
+}
+
+/* FOOTER */
+
+.site-footer {
+  position: relative;
+  padding: 38px 20px 25px;
+  background: #e9ddca;
+  text-align: center;
+}
+
+.site-footer::before {
+  content: "◆";
+  position: absolute;
+  top: -8px;
+  left: 5%;
+  right: 5%;
+  height: 1px;
+  background: #b58b60;
+  color: #b58b60;
+  line-height: 1px;
+  text-align: center;
+}
+
+.site-footer h2 {
+  margin: 0 0 14px;
+  font-size: 2.3rem;
+}
+
+.site-footer p {
+  color: #756c68;
+  margin-bottom: 14px;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 15px;
+  font-size: 0.85rem;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+.copyright {
+  font-size: 0.75rem;
+  color: #756c68;
+}
+
+:focus-visible {
+  outline: 3px solid #9b6738;
+  outline-offset: 3px;
+}
+
+/* TABLET LAYOUT */
+
+@media (max-width: 850px) {
+  .desktop-nav {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: block;
+    border: 0;
+    background: transparent;
+    color: #30282c;
+    font-size: 1.8rem;
+    padding: 8px;
+  }
+
+  .mobile-nav.open {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    padding: 20px 5%;
+    background: #fff9f0;
+    border-top: 1px solid #b58b60;
+  }
+
+  .mobile-nav a {
+    font-weight: 700;
+    text-transform: uppercase;
+  }
+
+  .creature-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .atlas-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+  }
+
+  .region-buttons {
+    gap: 15px;
+  }
+}
+
+/* MOBILE LAYOUT */
+
+@media (max-width: 600px) {
+  .container {
+    width: 88%;
+  }
+
+  .header-inner {
+    min-height: 68px;
+  }
+
+  .logo {
+    font-size: 1.55rem;
+  }
+
+  .hero {
+    min-height: 340px;
+    background-image: none !important;
+    background-color: #f3ebdd;
+  }
+
+  .hero::before {
+    display: none;
+  }
+
+  .hero h1 {
+    font-size: 3.1rem;
+    line-height: 0.95;
+  }
+
+  .hero-label {
+    color: #b58b60;
+  }
+
+  .hero p {
+    font-size: 0.95rem;
+  }
+
+  .hero .btn {
+    width: 240px;
+  }
+
+  .home-section {
+    padding: 20px 0 50px;
+  }
+
+  .section-title {
+    font-size: 2.4rem;
+  }
+
+  .creature-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .creature-card {
+    padding: 10px;
+  }
+
+  .card-image {
+    height: 205px;
+  }
+
+  .creature-card h3 {
+    font-size: 1.7rem;
+    margin: 12px 0 20px;
+  }
+
+  .creature-card .btn {
+    min-width: 185px;
+  }
+
+  .view-all {
+    display: none;
+  }
+
+  .quiz-promo {
+    min-height: 250px;
+    margin: 5px auto 110px;
+    padding: 25px;
+    background-image: none !important;
+    background-color: #fff9f0;
+  }
+
+  .quiz-promo h2 {
+    font-size: 2.5rem;
+  }
+
+  .page-heading {
+    padding: 40px 0 45px;
+  }
+
+  .page-heading h1 {
+    font-size: 3rem;
+  }
+
+  .page-heading p {
+    font-size: 0.9rem;
+  }
+
+  .page-heading .section-rule {
+    display: none;
+  }
+
+  .explore-controls {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .explore-tabs {
+    gap: 10px;
+  }
+
+  .explore-tab {
+    flex: 1;
+    padding: 12px 10px;
+    font-size: 0.75rem;
+  }
+
+  .result-count {
+    margin-bottom: 20px;
+  }
+
+  .profile-back {
+    margin: 30px 0;
+  }
+
+  .profile-mobile-image {
+    display: block;
+    width: 100%;
+    height: 310px;
+    border: 1px solid #b58b60;
+    border-radius: 4px;
+    padding: 8px;
+    background: #e0d0b9;
+  }
+
+  .profile-mobile-image picture,
+  .profile-mobile-image img {
+    width: 100%;
+    height: 100%;
+  }
+
+  .profile-mobile-image img {
+    object-fit: cover;
+    mix-blend-mode: luminosity;
+  }
+
+  .profile-hero {
+    background-image: none !important;
+    min-height: 0;
+    background: transparent;
+  }
+
+  .profile-hero::before {
+    display: none;
+  }
+
+  .profile-hero-content {
+    padding: 25px 0 5px;
+  }
+
+  .profile-hero h1 {
+    font-size: 3.5rem;
+    margin-bottom: 25px;
+  }
+
+  .profile-details p {
+    font-size: 1rem;
+    margin-bottom: 17px;
+  }
+
+  .favorite-button {
+    width: 100%;
+  }
+
+  .profile-section {
+    padding: 5px 0 35px;
+  }
+
+  .profile-section h2 {
+    font-size: 2.3rem;
+  }
+
+  .abilities-list {
+    display: block;
+    line-height: 2.8;
+  }
+
+  .atlas-section h2 {
+    font-size: 2.2rem;
+  }
+
+  .region-buttons {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    margin-bottom: 40px;
+  }
+
+  .region-button {
+    min-height: 55px;
+  }
+
+  .atlas-panel {
+    padding: 35px 18px 55px;
+  }
+
+  .atlas-panel h2 {
+    font-size: 2rem;
+  }
+
+  .atlas-cards {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .quiz-section {
+    padding-bottom: 60px;
+  }
+
+  .quiz-status h2 {
+    font-size: 1.8rem;
+  }
+
+  .scroll-panel {
+    min-height: 590px;
+    padding: 105px 35px 90px;
+  }
+
+  .scroll-panel h3 {
+    font-size: 1.7rem;
+    margin-bottom: 25px;
+  }
+
+  .quiz-answer {
+    min-height: 55px;
+  }
+
+  .quiz-action {
+    width: 85%;
+  }
+
+  .site-footer {
+    padding: 28px 12px 22px;
+  }
+
+  .site-footer h2 {
+    font-size: 2rem;
+  }
+
+  .site-footer p {
+    font-size: 0.8rem;
+  }
+
+  .footer-links {
+    font-size: 0.75rem;
+    gap: 9px;
+  }
+}
