@@ -1245,22 +1245,31 @@ section.lit > h2 {
 .project:hover .projectshot {
   transform: scale(1.06);
 }
-.projectart:before {
-  content: 'VIEW ✦';
+.view-sticker {
   position: absolute;
-  z-index: 2;
+  z-index: 3;
   top: 14px;
   right: 14px;
   background: var(--gold);
   color: #fff;
   font: 800 12px monospace;
+  text-decoration: none;
   padding: 8px 10px;
   border: 2px solid #fff;
   transform: scale(0) rotate(-20deg);
   transition: transform 0.35s cubic-bezier(0.2, 1.6, 0.4, 1);
 }
-.project:hover .projectart:before {
+.project:hover .view-sticker,
+.view-sticker:focus-visible {
   transform: scale(1) rotate(8deg);
+}
+.view-sticker:hover {
+  background: var(--ink);
+}
+@media (hover: none) {
+  .view-sticker {
+    transform: scale(1) rotate(8deg);
+  }
 }
 @media (min-width: 551px) {
   .project:last-child:nth-child(odd) {
